@@ -1,0 +1,127 @@
+git config --global user.name "(name)"
+git config --global user.email "(email)"
+
+git config user.name
+git config user.email
+git config --list
+
+
+git        
+
+clear  =>  for delete all
+
+
+git init "(name project)"
+
+ls  => for all c
+
+cd (name project)
+
+ls -a
+
+git status
+
+touch (name file)
+
+git status
+
+git add (name file) (name file two)  || git add .  => all
+
+git status
+
+git commit -m "(message or commit)"
+
+git status
+
+git log
+
+""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+touch (name file One) (name file two)
+
+git status
+
+git add (name file One) (name two)
+or
+git add .
+
+git status
+
+git commit -m "(message or commit)"
+
+git status
+
+git log
+
+code .
+
+
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+
+
+git checkout commit (ex:3af15ac8c9e49a9b936a1d08d06e11c6e5cd0782)
+
+git checkout master
+
+git branch (name = new ) => for create new branck
+
+git status
+
+git checkout (name = new) for check the commit 
+
+
+git checkout master 
+
+
+git checkout master 
+git merge (name = new) =>  master == (name = new) for one commit 
+  => (HEAD -> master, new)
+
+
+
+""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+connect git a github and add github
+
+git remote -v
+
+git remote add origin (https)
+
+git remote -v
+
+git push -u origin master
+
+git pull origin master
+
+"""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""""
+change or update file or folder or code 
+
+git checkout (name branch)
+
+"change the code or "
+
+git status
+
+git add .
+
+git status
+
+git commit -m "(message the change)"
+
+git status
+
+git checkout master
+
+git merge (name = new)
+
+git push -u origin master
+
+
+
+
+
+
+
+
+
+
+
